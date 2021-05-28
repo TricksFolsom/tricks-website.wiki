@@ -2,6 +2,7 @@ Update code from Jordan
 : git checkout master
 
 Updating code changes
+
 :git pull
 :rake db:migrate
 :rails s
